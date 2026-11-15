@@ -247,6 +247,46 @@
         </div>
       </article>
 
+      <article class="project" id="guyed-mast">
+        <div class="img tall"><img class="contain" src="../images/mast-gust.gif" alt="Animation of the mast swaying in the strongest gust of a simulated storm"></div>
+        <div class="body">
+          <div class="cat">Industry · Structural analysis &amp; FEM</div>
+          <h3>21 m guyed lattice mast for school WiFi in northern Nigeria</h3>
+          <ul class="tags"><li>CalculiX</li><li>FreeCAD</li><li>Python</li><li>ParaView</li><li>EN 1993-3-1</li><li>EN 1991-1-4</li><li>Buckling</li><li>Wind dynamics</li><li>Fatigue</li></ul>
+          <p>Structural design check of a triangular lattice mast carrying WiFi sector antennas and a 0.6 m microwave dish, for schools in northern Nigeria.</p>
+          <div class="pwm">
+            <div><h4>Problem</h4><p>A first check of the initial layout showed overloaded legs and guys and too much dish tilt for a stable radio link.</p></div>
+            <div><h4>What I did</h4><p>Built a nonlinear FE model of the mast and guys, checked it against hand calculations, and moved the anchors out, added a third guy level and set the guy pretensions.</p></div>
+            <div><h4>Result</h4><p>Highest member use 80 % of the allowable. Dish tilt 0.56° against a 1.0° limit. The mast stays standing if any one guy breaks.</p></div>
+          </div>
+          <details class="thesis-sum">
+            <summary>Read the project summary</summary>
+            <h4>Loads</h4>
+            <p>Northern Nigeria has no official extreme-wind map, so I derived a basic wind speed of 33 m/s from published gust data for the region and its neighbours. Antenna and dish drag come from manufacturer datasheets.</p>
+            <h4>Analyses</h4>
+            <ul>
+              <li>Nonlinear static analysis with slack-capable guys, in three wind directions and with part-wind (patch) loading.</li>
+              <li>Natural frequencies and buckling, global and local, including the guys' own vibration.</li>
+              <li>Time-domain storm simulation with turbulent wind records, and gust fatigue of the guys over 50 years.</li>
+              <li>Vortex shedding on the diagonals, and the loss of any single guy.</li>
+              <li>Key results confirmed by an independent beam model and by hand calculations.</li>
+            </ul>
+            <h4>Design decisions</h4>
+            <ul>
+              <li>Anchor radius increased from 5.25 m to 9 m and a third guy level added at 20.5 m.</li>
+              <li>Diagonals changed from round bars to CHS 33.7 × 3.2 tubes to stop vortex-induced fatigue.</li>
+              <li>Guy pretension set per level (10.5 / 10.0 / 15.0 kN from bottom to top) so every guy stays taut, even when installed 15 % below target.</li>
+              <li>Guy dampers specified on all three levels, because the guys vibrate close to the mast's own frequencies.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="gallery">
+          <figure class="wide"><a href="../images/mast-storm.png" target="_blank" rel="noopener"><img src="../images/mast-storm.png" alt="FE model of the mast under design wind load, coloured by axial force" loading="lazy"></a><figcaption>FE model under the design storm: blue = compression, red = tension (deformation × 5)</figcaption></figure>
+          <figure class="wide"><a href="../images/mast-results.png" target="_blank" rel="noopener"><img src="../images/mast-results.png" alt="Share of the allowable value used, initial layout versus final design"></a><figcaption>Share of the allowable value used: initial layout versus final design</figcaption></figure>
+          <figure class="full"><a href="../images/mast-layout.png" target="_blank" rel="noopener"><img src="../images/mast-layout.png" alt="Initial and final guy layout of the 21 m mast, drawn to scale" loading="lazy"></a><figcaption>Guy layout drawn to scale: initial layout and final design, with guy heights and pretensions</figcaption></figure>
+        </div>
+      </article>
+
       <article class="project">
         <div class="img art">
           <svg width="150" height="110" viewBox="0 0 150 110" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
@@ -639,6 +679,32 @@
 
     "Let's talk": "Sprechen wir",
     "Open to design, test and analysis engineering roles in Germany.": "Offen für Positionen in Konstruktion, Versuch und Berechnung in Deutschland.",
+    "Industry · Structural analysis &amp; FEM": "Industrie · Tragwerksberechnung &amp; FEM",
+    "21 m guyed lattice mast for school WiFi in northern Nigeria": "21-m-Gittermast mit Abspannung für Schul-WLAN in Nordnigeria",
+    "Wind dynamics": "Winddynamik",
+    "Fatigue": "Ermüdung",
+    "Structural design check of a triangular lattice mast carrying WiFi sector antennas and a 0.6 m microwave dish, for schools in northern Nigeria.": "Statischer und dynamischer Nachweis eines dreieckigen Gittermasts mit WLAN-Sektorantennen und einer 0,6-m-Richtfunkantenne für Schulen in Nordnigeria.",
+    "A first check of the initial layout showed overloaded legs and guys and too much dish tilt for a stable radio link.": "Eine erste Prüfung des Ausgangsentwurfs ergab überlastete Eckstiele und Abspannseile sowie zu viel Schiefstellung der Richtfunkantenne für eine stabile Funkverbindung.",
+    "Built a nonlinear FE model of the mast and guys, checked it against hand calculations, and moved the anchors out, added a third guy level and set the guy pretensions.": "Nichtlineares FE-Modell von Mast und Abspannung erstellt und mit Handrechnungen abgeglichen; Anker weiter nach außen gesetzt, eine dritte Abspannebene ergänzt und die Vorspannungen festgelegt.",
+    "Highest member use 80 % of the allowable. Dish tilt 0.56° against a 1.0° limit. The mast stays standing if any one guy breaks.": "Höchste Auslastung 80 %. Schiefstellung der Antenne 0,56° bei 1,0° zulässig. Der Mast bleibt auch beim Ausfall eines beliebigen Seils stehen.",
+    "Read the project summary": "Projektzusammenfassung lesen",
+    "Loads": "Lasten",
+    "Northern Nigeria has no official extreme-wind map, so I derived a basic wind speed of 33 m/s from published gust data for the region and its neighbours. Antenna and dish drag come from manufacturer datasheets.": "Für Nordnigeria gibt es keine amtliche Windzonenkarte. Deshalb habe ich aus veröffentlichten Böendaten der Region und der Nachbarländer eine Basiswindgeschwindigkeit von 33 m/s abgeleitet. Die Windlasten der Antennen stammen aus Herstellerdatenblättern.",
+    "Analyses": "Berechnungen",
+    "Nonlinear static analysis with slack-capable guys, in three wind directions and with part-wind (patch) loading.": "Nichtlineare Statik mit schlaff werdenden Seilen, drei Windrichtungen und Teilflächen-Windlast.",
+    "Natural frequencies and buckling, global and local, including the guys' own vibration.": "Eigenfrequenzen und Knicken, global und lokal, einschließlich der Eigenschwingungen der Seile.",
+    "Time-domain storm simulation with turbulent wind records, and gust fatigue of the guys over 50 years.": "Sturmsimulation im Zeitbereich mit turbulenten Windverläufen und Böen-Ermüdung der Seile über 50 Jahre.",
+    "Vortex shedding on the diagonals, and the loss of any single guy.": "Wirbelerregung der Diagonalen und Ausfall eines einzelnen Seils.",
+    "Key results confirmed by an independent beam model and by hand calculations.": "Wesentliche Ergebnisse mit einem unabhängigen Balkenmodell und Handrechnungen bestätigt.",
+    "Design decisions": "Konstruktive Entscheidungen",
+    "Anchor radius increased from 5.25 m to 9 m and a third guy level added at 20.5 m.": "Ankerradius von 5,25 m auf 9 m vergrößert und eine dritte Abspannebene auf 20,5 m ergänzt.",
+    "Diagonals changed from round bars to CHS 33.7 × 3.2 tubes to stop vortex-induced fatigue.": "Diagonalen von Rundstäben auf Rohre CHS 33,7 × 3,2 umgestellt, um wirbelerregte Ermüdung zu verhindern.",
+    "Guy pretension set per level (10.5 / 10.0 / 15.0 kN from bottom to top) so every guy stays taut, even when installed 15 % below target.": "Vorspannung je Ebene festgelegt (10,5 / 10,0 / 15,0 kN von unten nach oben), damit jedes Seil gespannt bleibt, auch bei 15 % zu geringer Montagevorspannung.",
+    "Guy dampers specified on all three levels, because the guys vibrate close to the mast's own frequencies.": "Seildämpfer auf allen drei Ebenen vorgesehen, da die Seile nahe den Eigenfrequenzen des Masts schwingen.",
+    "Strongest gust of a simulated storm (deformation × 5, colour = member force)": "Stärkste Böe eines simulierten Sturms (Verformung × 5, Farbe = Stabkraft)",
+    "Share of the allowable value used: initial layout versus final design": "Ausnutzung des zulässigen Werts: Ausgangsentwurf und endgültiger Entwurf",
+    "Guy layout drawn to scale: initial layout and final design, with guy heights and pretensions": "Abspannung maßstäblich: Ausgangsentwurf und endgültiger Entwurf, mit Seilhöhen und Vorspannungen",
+    "FE model under the design storm: blue = compression, red = tension (deformation × 5)": "FE-Modell unter Bemessungswind: blau = Druck, rot = Zug (Verformung × 5)",
     "© 2026 Mustapha Olunrebi · Bremen/Nienburg, Germany": "© 2026 Mustapha Olunrebi · Bremen/Nienburg"
   };
   var TITLE = { en: document.title, de: "Mustapha Olunrebi | Maschinenbauingenieur" };
