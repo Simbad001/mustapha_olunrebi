@@ -287,6 +287,45 @@
         </div>
       </article>
 
+      <article class="project" id="lattice-tower">
+        <div class="img tall"><img class="contain" src="images/tower-rotate.gif" alt="Rotating FE model of the 30 m lattice tower, legs coloured by member force under the design storm"></div>
+        <div class="body">
+          <div class="cat">Industry · Structural analysis &amp; FEM</div>
+          <h3>30 m tapered lattice tower for telecom in northern Nigeria</h3>
+          <ul class="tags"><li>CalculiX</li><li>Python</li><li>EN 1993-3-1</li><li>EN 1991-1-4</li><li>EN 1993-1-9</li><li>Buckling</li><li>Vortex shedding</li><li>Fatigue</li></ul>
+          <p>Finite element design check of a self-supporting square lattice tower, 3.0 m wide at the base and tapering to 1.2 m, carrying three sector antennas and a 0.6 m microwave dish.</p>
+          <div class="pwm">
+            <div><h4>Problem</h4><p>The starting design was strong enough for the design storm, but its slender tubes would vibrate in steady everyday winds. Fatigue damage reached 11 in the top legs and over 400 in the longest bracing, against a limit of 1.</p></div>
+            <div><h4>What I did</h4><p>Built a nonlinear FE model of the whole tower, verified it against hand calculations and an independent frame model, and redesigned the top legs, the bracing and the bracing layout in three iterations.</p></div>
+            <div><h4>Result</h4><p>Highest member use 43 % of the allowable. Antenna tilt 0.28° against a 1.0° limit. Worst 50-year fatigue damage 0.44 against a limit of 1.</p></div>
+          </div>
+          <details class="thesis-sum">
+            <summary>Read the project summary</summary>
+            <h4>Loads</h4>
+            <p>Same site and equipment as the guyed mast, with a basic wind speed of 33 m/s. The gust factor of 1.10 is the larger of the Eurocode value and a time-domain storm simulation.</p>
+            <h4>Analyses</h4>
+            <ul>
+              <li>Second-order static analysis with wind on a face and on a corner of the tower.</li>
+              <li>Natural frequencies (first bending mode 2.49 Hz) and linear buckling: the first buckling load is 8.1 times the design storm.</li>
+              <li>Time-domain storm simulation with turbulent wind records.</li>
+              <li>Vortex shedding of every member type, for every end fixity from pinned to clamped, and gust and vortex fatigue over 50 years.</li>
+              <li>Every key result confirmed a second way, by an independent frame model or a hand calculation, within 0.4 %.</li>
+            </ul>
+            <h4>Design decisions</h4>
+            <ul>
+              <li>Top legs changed from CHS 76.1 × 4 to CHS 88.9 × 5, with CHS 114.3 × 6.3 up to 12 m.</li>
+              <li>All bracing CHS 60.3 × 3.2 with bolted ends, which fatigue far less than welded ends.</li>
+              <li>Horizontals only at the five plan-bracing levels, each split in half by cross plan bracing, so no member is long enough to lock in to frequent winds.</li>
+              <li>Foundation design loads given: overturning moment 1134 kNm and uplift of 246 kN per leg.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="gallery">
+          <figure class="full"><a href="images/tower-vortex.png" target="_blank" rel="noopener"><img src="images/tower-vortex.png" alt="Vortex-induced fatigue damage, earlier layouts versus final design" loading="lazy"></a><figcaption>Vortex-induced fatigue damage over 50 years: earlier layouts versus final design (1.0 = fatigue life used up)</figcaption></figure>
+          <figure class="full"><a href="images/tower-results.png" target="_blank" rel="noopener"><img src="images/tower-results.png" alt="Share of the allowable value used by each check of the final tower" loading="lazy"></a><figcaption>Final design: share of the allowable value used by each check</figcaption></figure>
+        </div>
+      </article>
+
       <article class="project">
         <div class="img art">
           <svg width="150" height="110" viewBox="0 0 150 110" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
@@ -705,6 +744,24 @@
     "Share of the allowable value used: initial layout versus final design": "Ausnutzung des zulässigen Werts: Ausgangsentwurf und endgültiger Entwurf",
     "Guy layout drawn to scale: initial layout and final design, with guy heights and pretensions": "Abspannung maßstäblich: Ausgangsentwurf und endgültiger Entwurf, mit Seilhöhen und Vorspannungen",
     "FE model under the design storm: blue = compression, red = tension (deformation × 5)": "FE-Modell unter Bemessungswind: blau = Druck, rot = Zug (Verformung × 5)",
+    "30 m tapered lattice tower for telecom in northern Nigeria": "30-m-Gitterturm mit Verjüngung für Telekommunikation in Nordnigeria",
+    "Vortex shedding": "Wirbelerregung",
+    "Finite element design check of a self-supporting square lattice tower, 3.0 m wide at the base and tapering to 1.2 m, carrying three sector antennas and a 0.6 m microwave dish.": "FE-Nachweis eines freistehenden quadratischen Gitterturms, unten 3,0 m breit und nach oben auf 1,2 m verjüngt, mit drei Sektorantennen und einer 0,6-m-Richtfunkantenne.",
+    "The starting design was strong enough for the design storm, but its slender tubes would vibrate in steady everyday winds. Fatigue damage reached 11 in the top legs and over 400 in the longest bracing, against a limit of 1.": "Der Ausgangsentwurf war für den Bemessungssturm fest genug, aber seine schlanken Rohre würden bei gleichmäßigem Alltagswind schwingen. Die Ermüdungsschädigung erreichte 11 in den oberen Eckstielen und über 400 in den längsten Verbänden, bei einem Grenzwert von 1.",
+    "Built a nonlinear FE model of the whole tower, verified it against hand calculations and an independent frame model, and redesigned the top legs, the bracing and the bracing layout in three iterations.": "Nichtlineares FE-Modell des gesamten Turms erstellt, mit Handrechnungen und einem unabhängigen Stabwerksmodell abgeglichen und obere Eckstiele, Verbände und Verbandsanordnung in drei Iterationen überarbeitet.",
+    "Highest member use 43 % of the allowable. Antenna tilt 0.28° against a 1.0° limit. Worst 50-year fatigue damage 0.44 against a limit of 1.": "Höchste Auslastung 43 %. Schiefstellung der Antenne 0,28° bei 1,0° zulässig. Größte Ermüdungsschädigung über 50 Jahre 0,44 bei einem Grenzwert von 1.",
+    "Same site and equipment as the guyed mast, with a basic wind speed of 33 m/s. The gust factor of 1.10 is the larger of the Eurocode value and a time-domain storm simulation.": "Gleicher Standort und gleiche Ausrüstung wie beim abgespannten Mast, Basiswindgeschwindigkeit 33 m/s. Der Böenfaktor 1,10 ist der größere Wert aus Eurocode und einer Sturmsimulation im Zeitbereich.",
+    "Second-order static analysis with wind on a face and on a corner of the tower.": "Statik nach Theorie II. Ordnung mit Wind auf eine Seite und auf eine Ecke des Turms.",
+    "Natural frequencies (first bending mode 2.49 Hz) and linear buckling: the first buckling load is 8.1 times the design storm.": "Eigenfrequenzen (erste Biegeeigenform 2,49 Hz) und lineares Knicken: die erste Knicklast ist 8,1-mal so groß wie der Bemessungssturm.",
+    "Time-domain storm simulation with turbulent wind records.": "Sturmsimulation im Zeitbereich mit turbulenten Windverläufen.",
+    "Vortex shedding of every member type, for every end fixity from pinned to clamped, and gust and vortex fatigue over 50 years.": "Wirbelerregung jedes Stabtyps für jede Endeinspannung von gelenkig bis eingespannt sowie Böen- und Wirbelermüdung über 50 Jahre.",
+    "Every key result confirmed a second way, by an independent frame model or a hand calculation, within 0.4 %.": "Jedes wesentliche Ergebnis auf einem zweiten Weg bestätigt, mit einem unabhängigen Stabwerksmodell oder einer Handrechnung, innerhalb von 0,4 %.",
+    "Top legs changed from CHS 76.1 × 4 to CHS 88.9 × 5, with CHS 114.3 × 6.3 up to 12 m.": "Obere Eckstiele von CHS 76,1 × 4 auf CHS 88,9 × 5 umgestellt, bis 12 m CHS 114,3 × 6,3.",
+    "All bracing CHS 60.3 × 3.2 with bolted ends, which fatigue far less than welded ends.": "Alle Verbände CHS 60,3 × 3,2 mit geschraubten Anschlüssen, die weit weniger ermüden als geschweißte.",
+    "Horizontals only at the five plan-bracing levels, each split in half by cross plan bracing, so no member is long enough to lock in to frequent winds.": "Horizontalstäbe nur auf den fünf Horizontalverbandsebenen, jeweils durch einen Kreuzverband halbiert, sodass kein Stab lang genug ist, um bei häufigen Windgeschwindigkeiten mitzuschwingen.",
+    "Foundation design loads given: overturning moment 1134 kNm and uplift of 246 kN per leg.": "Fundamentlasten angegeben: Kippmoment 1134 kNm und Zugkraft von 246 kN je Eckstiel.",
+    "Vortex-induced fatigue damage over 50 years: earlier layouts versus final design (1.0 = fatigue life used up)": "Wirbelerregte Ermüdungsschädigung über 50 Jahre: frühere Entwürfe und endgültiger Entwurf (1,0 = Lebensdauer aufgebraucht)",
+    "Final design: share of the allowable value used by each check": "Endgültiger Entwurf: Ausnutzung des zulässigen Werts je Nachweis",
     "© 2026 Mustapha Olunrebi · Bremen/Nienburg, Germany": "© 2026 Mustapha Olunrebi · Bremen/Nienburg"
   };
   var TITLE = { en: document.title, de: "Mustapha Olunrebi | Maschinenbauingenieur" };
